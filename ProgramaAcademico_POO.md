@@ -35,64 +35,64 @@ Modelar sistemas complejos de manera comprensible, modular y reutilizable, repre
 
 ## Unidades de Aprendizaje
 ### Unidad 1. Fundamentos de Programación en Java
-1.1. Entorno de programación 
-1.2. Comentarios 
-1.3. Programa Principal 
-1.4. Introducción a Java
-1.4.1. Tipos de datos 
-1.4.2. Constantes 
-1.4.3. Operadores básicos 
-1.4.4. Estructuras condicionales 
-1.4.5. Estructuras iterativas 
-1.4.6. Métodos
-1.4.7. Clases y Objetos
+1. Entorno de programación
+2. Comentarios
+3. Programa Principal 
+4. Introducción a Java
+5. Clases y Objetos
+6. Tipos de datos
+7. Constantes
+8. Operadores básicos
+9. Estructuras condicionales
+10. Estructuras iterativas
+11. Métodos
 
 ### Unidad 2. Ingeniería de Software Orientada a Objetos
-2.1 ¿Qué es la Ingeniería de Software?
-2.2. Modelado
-2.3. Resolución de Problemas: Del problema a los objetos
-2.4. Modelado del dominio 
+1. ¿Qué es la Ingeniería de Software?
+2. Ingeniería de Software Orientado a Objetos: Modelado
+3. Resolución de Problemas: Del problema a los objetos
+4. Modelado del dominio 
 
 ### Unidad 3. Conceptos Básicos de Orientación a Objetos
 
-3.1 Terminología: objetos, clases, herencia y cohesión. 
-3.2 Complejidad del software: descomposición, abstracción y jerarquías. 
-3.3 Abstracción 
-3.4 Encapsulación
-3.5 Cohesión y acoplamiento 
-3.6 Clases y objetos
-3.7 Objetos: estado, comportamiento, identidad, responsabilidad de objetos
-3.8 Constructores
-3.9 Visibilidad y encapsulación práctica
-3.10 Asociación y Dependencia
-3.11 Agregación
-3.12 Composición
-3.13 Herencia simple
-3.14 Sobrescritura
-3.15 Polimorfismo
-3.16 Clases abstractas
-3.17 Interfaces
-3.18 Sobrecarga
-3.19 Colecciones
-3.20 Enumeraciones
-3.21 Excepciones
-3.22 Principios de Diseño
-3.22.1 Do The Simplest Thing That Could Possibly Work
-3.22.2 KISS
-3.22.3 YAGNI
-3.22.4 SRP (Single Responsibility Principle)
-3.22.5 OCP (Open Closed Principle)
-3.22.6 DRY
+1. Terminología: objetos, clases, herencia y cohesión. 
+2. Complejidad del software: descomposición, abstracción y jerarquías. 
+3. Abstracción 
+4. Encapsulación
+5. Cohesión y acoplamiento 
+6. Clases y objetos
+7. Objetos: estado, comportamiento, identidad, responsabilidad de objetos
+8. Constructores
+9. Visibilidad y encapsulación práctica
+10. Asociación y Dependencia
+11. Agregación
+12. Composición
+13. Herencia simple
+14. Sobrescritura
+15. Polimorfismo
+16. Clases abstractas
+17. Interfaces
+18. Sobrecarga
+19. Colecciones
+20. Enumeraciones
+21. Excepciones
+22. Principios de Diseño
+22. Do The Simplest Thing That Could Possibly Work
+23. KISS
+24. YAGNI
+25. SRP (Single Responsibility Principle)
+26. OCP (Open Closed Principle)
+27. DRY
       
 ### Unidad 4. Análisis y Diseño Orientado a Objetos
-   4.1 El proceso de análisis OO
-   4.2 El proceso de diseño OO
-   4.3 Identificación de objetos
-   4.4 Desde la especificación al análisis y al diseño
-   4.5 Modelado con UML
-    4.5.1 Visión General de UML
-    4.5.1 Diagramas de Casos de Uso
-    4.5.2 Diagramas de Clases
+1. El proceso de análisis OO
+2. El proceso de diseño OO
+3. Identificación de objetos
+4. Desde la especificación al análisis y al diseño
+5. Modelado con UML
+6. Visión General de UML
+7. Diagramas de Casos de Uso
+8. Diagramas de Clases
 
 ## Bibliografía Básica 
 
